@@ -10,32 +10,11 @@
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Screenshots](#screenshots)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [How to Use](#how-to-use)
-- [Build a Standalone Executable](#build-a-standalone-executable)
-- [Project Structure](#project-structure)
-- [How It Works](#how-it-works)
-- [Error Handling](#error-handling)
-- [Limitations](#limitations)
-- [Future Enhancements](#future-enhancements)
-- [License](#license)
-- [Author](#author)
-
----
-
 ## Overview
 
 Business users often need quick answers from spreadsheets, such as *total sales by region* or *average salary by department*, without writing formulas or code. **Corporate Data Analyzer** solves this with a simple point-and-click desktop interface.
 
 Load a CSV or Excel file, pick a category column, a numeric column, and an aggregation method, and the app instantly produces a sorted report and a chart. Both can be exported with a single click.
-
-The application can be packaged as a single `.exe`, so end users **do not need Python installed**.
 
 ---
 
@@ -51,17 +30,6 @@ The application can be packaged as a single `.exe`, so end users **do not need P
 | 6 | **Chart builder** | Generate Bar, Column, Line, or Pie charts directly inside the application |
 | 7 | **Chart export** | Save charts as high-resolution (200 DPI) PNG images |
 | 8 | **Friendly validation** | Clear, plain-language messages guide users through every step |
-
----
-
-## Screenshots
-
-> Add screenshots of the application to a `screenshots/` folder and reference them here.
-
-<!--
-![Report Builder](screenshots/report_builder.png)
-![Chart Builder](screenshots/chart_builder.png)
--->
 
 ---
 
@@ -144,30 +112,6 @@ chart_column_Region_sum_Sales_20261211_143102.png
 
 ---
 
-## Build a Standalone Executable
-
-Package the app into a single Windows executable that runs without Python:
-
-```bash
-pip install pyinstaller
-pyinstaller --onefile --windowed --name DataAnalyzer corporate_data_analyzer.py
-```
-
-The executable will be created in the `dist/` folder.
-
----
-
-## Project Structure
-
-```
-corporate-data-analyzer/
-├── corporate_data_analyzer.py   # Main application (logic + GUI)
-├── README.md                    # Project documentation
-├── requirements.txt             # Python dependencies
-├── screenshots/                 # Application screenshots (optional)
-└── LICENSE                      # License file
-```
-
 **Suggested `requirements.txt`:**
 
 ```
@@ -239,15 +183,4 @@ The application validates user actions and shows clear messages for common situa
 
 This project is licensed under the [MIT License](LICENSE).
 
----
 
-## Author
-
-**Shantanu Sharma**
-
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
-
----
-
-*If you find this project useful, consider giving it a star.*
