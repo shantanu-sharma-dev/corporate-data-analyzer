@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Region,City,Category,Product,Salesperson,Quantity,Unit_Price,Discount_Percent,Total_Sales
+ORD1108,2025-01-02,South,Chennai,Furniture,Bookshelf,Priya Nair,2,6000,0,12000.0
+ORD1034,2025-01-02,West,Mumbai,Appliances,Microwave,Priya Nair,3,9000,10,24300.0
+ORD1048,2025-01-05,South,Hyderabad,Appliances,Mixer Grinder,Amit Verma,7,4500,15,26775.0
+ORD1144,2025-01-05,East,Patna,Stationery,Notebook Pack,Karan Mehta,7,450,5,2992.5
+ORD1041,2025-01-05,South,Hyderabad,Stationery,Pen Set,Priya Nair,6,300,0,1800.0
+ORD1081,2025-01-10,West,Pune,Appliances,Air Purifier,Sneha Iyer,2,14000,10,25200.0
+ORD1115,2025-01-11,East,Kolkata,Electronics,Laptop,Sneha Iyer,10,55000,15,467500.0
+ORD1066,2025-01-13,South,Hyderabad,Stationery,Notebook Pack,Amit Verma,4,450,0,1800.0
+ORD1056,2025-01-15,East,Patna,Appliances,Mixer Grinder,Amit Verma,9,4500,5,38475.0
+ORD1082,2025-01-16,North,Jaipur,Furniture,Bookshelf,Neha Gupta,2,6000,0,12000.0
+ORD1135,2025-01-19,East,Patna,Appliances,Air Purifier,Karan Mehta,8,14000,15,95200.0
+ORD1154,2025-01-20,East,Patna,Appliances,Microwave,Rahul Singh,3,9000,0,27000.0
+ORD1050,2025-01-21,South,Bengaluru,Furniture,Office Chair,Rahul Singh,5,7500,5,35625.0
+ORD1137,2025-01-24,North,Jaipur,Furniture,Bookshelf,Rahul Singh,5,6000,0,30000.0
+ORD1007,2025-01-24,East,Patna,Stationery,Printer Paper,Sneha Iyer,4,650,0,2600.0
+ORD1046,2025-01-27,East,Kolkata,Stationery,Printer Paper,Amit Verma,8,650,5,4940.0
+ORD1174,2025-01-27,East,Patna,Electronics,Smartphone,Rahul Singh,6,22000,10,118800.0
+ORD1021,2025-01-30,West,Mumbai,Electronics,Smartphone,Neha Gupta,5,22000,0,110000.0
+ORD1037,2025-01-30,North,Chandigarh,Appliances,Mixer Grinder,Karan Mehta,9,4500,0,40500.0
+ORD1103,2025-02-03,East,Kolkata,Electronics,Smartphone,Priya Nair,8,22000,0,176000.0
+ORD1168,2025-02-03,West,Mumbai,Electronics,Smartphone,Neha Gupta,10,22000,0,220000.0
+ORD1172,2025-02-04,West,Pune,Stationery,Pen Set,Amit Verma,3,300,10,810.0
+ORD1055,2025-02-05,North,Chandigarh,Furniture,Desk,Rahul Singh,6,12000,5,68400.0
+ORD1141,2025-02-07,North,Jaipur,Stationery,Printer Paper,Priya Nair,9,650,0,5850.0
+ORD1006,2025-02-10,East,Kolkata,Appliances,Mixer Grinder,Karan Mehta,2,4500,10,8100.0
+ORD1119,2025-02-15,West,Pune,Appliances,Mixer Grinder,Rahul Singh,1,4500,10,4050.0
+ORD1159,2025-02-16,North,Jaipur,Stationery,Notebook Pack,Sneha Iyer,2,450,10,810.0
+ORD1171,2025-02-18,South,Bengaluru,Stationery,Pen Set,Rahul Singh,7,300,10,1890.0
+ORD1136,2025-02-20,North,Delhi,Stationery,Notebook Pack,Sneha Iyer,2,450,10,810.0
+ORD1001,2025-02-22,North,Delhi,Stationery,Notebook Pack,Sneha Iyer,4,450,0,1800.0
+ORD1086,2025-02-22,West,Pune,Furniture,Office Chair,Sneha Iyer,10,7500,0,75000.0
+ORD1068,2025-02-24,West,Pune,Appliances,Microwave,Priya Nair,3,9000,0,27000.0
+ORD1088,2025-02-24,East,Kolkata,Stationery,Notebook Pack,Priya Nair,7,450,10,2835.0
+ORD1165,2025-02-25,North,Jaipur,Appliances,Air Purifier,Priya Nair,9,14000,15,107100.0
+ORD1164,2025-02-28,South,Bengaluru,Electronics,Laptop,Sneha Iyer,7,55000,15,327250.0
+ORD1176,2025-02-28,West,Mumbai,Electronics,Smartphone,Rahul Singh,9,22000,5,188100.0
+ORD1149,2025-02-28,East,Kolkata,Stationery,Pen Set,Priya Nair,5,300,5,1425.0
+ORD1069,2025-03-04,South,Chennai,Appliances,Microwave,Priya Nair,9,9000,0,81000.0
+ORD1160,2025-03-06,South,Hyderabad,Electronics,Laptop,Karan Mehta,6,55000,0,330000.0
+ORD1022,2025-03-07,North,Delhi,Appliances,Microwave,Sneha Iyer,9,9000,0,81000.0
+ORD1061,2025-03-07,West,Pune,Appliances,Mixer Grinder,Neha Gupta,5,4500,15,19125.0
+ORD1186,2025-03-08,East,Kolkata,Electronics,Smartphone,Priya Nair,7,22000,0,154000.0
+ORD1147,2025-03-09,North,Jaipur,Appliances,Microwave,Amit Verma,10,9000,5,85500.0
+ORD1126,2025-03-16,West,Pune,Appliances,Microwave,Priya Nair,8,9000,15,61200.0
+ORD1073,2025-03-19,East,Bhubaneswar,Stationery,Printer Paper,Neha Gupta,2,650,0,1300.0
+ORD1175,2025-03-21,East,Bhubaneswar,Electronics,Headphones,Sneha Iyer,9,3500,0,31500.0
+ORD1035,2025-03-21,East,Bhubaneswar,Stationery,Pen Set,Neha Gupta,9,300,10,2430.0
+ORD1189,2025-03-29,West,Pune,Electronics,Smartphone,Karan Mehta,1,22000,5,20900.0
+ORD1193,2025-03-30,South,Chennai,Electronics,Laptop,Karan Mehta,5,55000,0,275000.0
+ORD1162,2025-03-31,North,Jaipur,Furniture,Office Chair,Amit Verma,9,7500,5,64125.0
+ORD1089,2025-04-01,East,Patna,Appliances,Mixer Grinder,Sneha Iyer,3,4500,10,12150.0
+ORD1052,2025-04-02,South,Chennai,Furniture,Office Chair,Sneha Iyer,7,7500,0,52500.0
+ORD1177,2025-04-03,South,Bengaluru,Electronics,Headphones,Rahul Singh,5,3500,0,17500.0
+ORD1067,2025-04-10,South,Bengaluru,Electronics,Smartphone,Sneha Iyer,7,22000,15,130900.0
+ORD1045,2025-04-18,North,Chandigarh,Furniture,Desk,Sneha Iyer,5,12000,15,51000.0
+ORD1002,2025-04-22,North,Chandigarh,Appliances,Microwave,Neha Gupta,1,9000,0,9000.0
+ORD1157,2025-04-22,West,Ahmedabad,Appliances,Air Purifier,Priya Nair,1,14000,5,13300.0
+ORD1014,2025-04-23,East,Patna,Appliances,Mixer Grinder,Neha Gupta,7,4500,5,29925.0
+ORD1184,2025-04-23,East,Patna,Appliances,Mixer Grinder,Priya Nair,5,4500,0,22500.0
+ORD1003,2025-04-23,North,Chandigarh,Furniture,Bookshelf,Priya Nair,9,6000,10,48600.0
+ORD1191,2025-04-24,West,Ahmedabad,Electronics,Smartphone,Rahul Singh,5,22000,5,104500.0
+ORD1124,2025-04-26,East,Patna,Electronics,Headphones,Amit Verma,7,3500,0,24500.0
+ORD1105,2025-04-26,South,Chennai,Appliances,Mixer Grinder,Karan Mehta,10,4500,15,38250.0
+ORD1054,2025-04-27,West,Mumbai,Furniture,Desk,Neha Gupta,6,12000,5,68400.0
+ORD1026,2025-04-28,South,Hyderabad,Furniture,Office Chair,Amit Verma,2,7500,0,15000.0
+ORD1011,2025-04-28,East,Patna,Furniture,Bookshelf,Amit Verma,6,6000,0,36000.0
+ORD1190,2025-05-05,West,Ahmedabad,Stationery,Notebook Pack,Priya Nair,7,450,0,3150.0
+ORD1138,2025-05-06,North,Jaipur,Stationery,Pen Set,Karan Mehta,7,300,0,2100.0
+ORD1013,2025-05-07,West,Pune,Appliances,Microwave,Sneha Iyer,5,9000,0,45000.0
+ORD1016,2025-05-09,North,Jaipur,Appliances,Mixer Grinder,Karan Mehta,8,4500,15,30600.0
+ORD1185,2025-05-11,North,Delhi,Furniture,Desk,Rahul Singh,4,12000,0,48000.0
+ORD1058,2025-05-11,East,Bhubaneswar,Electronics,Smartphone,Amit Verma,10,22000,0,220000.0
+ORD1018,2025-05-15,North,Jaipur,Appliances,Microwave,Karan Mehta,8,9000,0,72000.0
+ORD1040,2025-05-16,East,Bhubaneswar,Furniture,Bookshelf,Priya Nair,6,6000,0,36000.0
+ORD1044,2025-05-16,North,Chandigarh,Stationery,Printer Paper,Amit Verma,2,650,0,1300.0
+ORD1111,2025-05-17,South,Bengaluru,Electronics,Headphones,Neha Gupta,4,3500,0,14000.0
+ORD1090,2025-05-18,East,Patna,Appliances,Air Purifier,Rahul Singh,7,14000,15,83300.0
+ORD1004,2025-05-23,East,Kolkata,Furniture,Bookshelf,Neha Gupta,7,6000,5,39900.0
+ORD1008,2025-05-23,South,Bengaluru,Electronics,Laptop,Priya Nair,2,55000,10,99000.0
+ORD1072,2025-05-27,West,Ahmedabad,Furniture,Desk,Neha Gupta,8,12000,0,96000.0
+ORD1109,2025-05-28,West,Ahmedabad,Appliances,Air Purifier,Sneha Iyer,1,14000,0,14000.0
+ORD1122,2025-05-28,West,Mumbai,Furniture,Desk,Priya Nair,9,12000,0,108000.0
+ORD1112,2025-05-28,North,Delhi,Furniture,Desk,Priya Nair,10,12000,15,102000.0
+ORD1095,2025-05-31,West,Ahmedabad,Appliances,Air Purifier,Neha Gupta,1,14000,0,14000.0
+ORD1169,2025-05-31,East,Patna,Stationery,Pen Set,Priya Nair,10,300,15,2550.0
+ORD1076,2025-06-02,North,Chandigarh,Appliances,Air Purifier,Priya Nair,1,14000,5,13300.0
+ORD1100,2025-06-04,North,Delhi,Stationery,Notebook Pack,Amit Verma,6,450,0,2700.0
+ORD1104,2025-06-05,West,Mumbai,Electronics,Laptop,Amit Verma,3,55000,15,140250.0
+ORD1106,2025-06-06,West,Pune,Appliances,Air Purifier,Karan Mehta,10,14000,10,126000.0
+ORD1097,2025-06-06,East,Bhubaneswar,Stationery,Pen Set,Rahul Singh,8,300,5,2280.0
+ORD1060,2025-06-08,East,Patna,Electronics,Headphones,Sneha Iyer,5,3500,15,14875.0
+ORD1180,2025-06-09,West,Pune,Appliances,Air Purifier,Sneha Iyer,3,14000,5,39900.0
+ORD1085,2025-06-09,North,Delhi,Stationery,Notebook Pack,Karan Mehta,10,450,0,4500.0
+ORD1036,2025-06-10,East,Kolkata,Electronics,Headphones,Amit Verma,9,3500,0,31500.0
+ORD1012,2025-06-11,East,Bhubaneswar,Stationery,Notebook Pack,Neha Gupta,4,450,15,1530.0
+ORD1163,2025-06-15,North,Delhi,Electronics,Smartphone,Amit Verma,4,22000,15,74800.0
+ORD1114,2025-06-15,West,Pune,Electronics,Headphones,Karan Mehta,1,3500,10,3150.0
+ORD1080,2025-06-17,North,Jaipur,Appliances,Air Purifier,Rahul Singh,4,14000,10,50400.0
+ORD1161,2025-06-18,South,Chennai,Furniture,Bookshelf,Neha Gupta,4,6000,0,24000.0
+ORD1118,2025-06-18,West,Pune,Stationery,Printer Paper,Priya Nair,2,650,0,1300.0
+ORD1132,2025-06-19,South,Bengaluru,Electronics,Laptop,Amit Verma,9,55000,15,420750.0
+ORD1129,2025-06-20,West,Mumbai,Appliances,Mixer Grinder,Karan Mehta,8,4500,5,34200.0
+ORD1065,2025-06-21,South,Hyderabad,Electronics,Smartphone,Amit Verma,9,22000,15,168300.0
+ORD1127,2025-06-24,South,Hyderabad,Furniture,Office Chair,Karan Mehta,5,7500,10,33750.0
+ORD1192,2025-06-28,South,Chennai,Electronics,Headphones,Rahul Singh,9,3500,0,31500.0
+ORD1042,2025-06-28,North,Delhi,Furniture,Bookshelf,Amit Verma,5,6000,0,30000.0
+ORD1145,2025-06-30,North,Chandigarh,Appliances,Air Purifier,Neha Gupta,4,14000,15,47600.0
+ORD1196,2025-06-30,West,Pune,Stationery,Pen Set,Karan Mehta,10,300,0,3000.0
+ORD1029,2025-07-01,West,Pune,Furniture,Office Chair,Priya Nair,2,7500,10,13500.0
+ORD1005,2025-07-03,South,Bengaluru,Electronics,Laptop,Rahul Singh,7,55000,0,385000.0
+ORD1150,2025-07-07,North,Delhi,Furniture,Bookshelf,Amit Verma,7,6000,15,35700.0
+ORD1197,2025-07-08,North,Jaipur,Appliances,Air Purifier,Rahul Singh,1,14000,0,14000.0
+ORD1151,2025-07-08,West,Mumbai,Stationery,Printer Paper,Sneha Iyer,2,650,10,1170.0
+ORD1053,2025-07-15,East,Bhubaneswar,Furniture,Desk,Amit Verma,3,12000,0,36000.0
+ORD1130,2025-07-16,West,Pune,Stationery,Notebook Pack,Neha Gupta,4,450,15,1530.0
+ORD1198,2025-07-16,North,Chandigarh,Electronics,Headphones,Priya Nair,10,3500,15,29750.0
+ORD1131,2025-07-17,West,Mumbai,Stationery,Printer Paper,Sneha Iyer,8,650,10,4680.0
+ORD1155,2025-07-18,West,Mumbai,Electronics,Laptop,Priya Nair,9,55000,0,495000.0
+ORD1038,2025-07-26,North,Delhi,Electronics,Headphones,Amit Verma,2,3500,0,7000.0
+ORD1030,2025-07-26,West,Pune,Electronics,Headphones,Sneha Iyer,2,3500,0,7000.0
+ORD1188,2025-07-27,West,Mumbai,Stationery,Printer Paper,Sneha Iyer,7,650,15,3867.5
+ORD1033,2025-07-28,North,Delhi,Electronics,Laptop,Priya Nair,4,55000,0,220000.0
+ORD1074,2025-08-01,West,Ahmedabad,Furniture,Bookshelf,Priya Nair,4,6000,0,24000.0
+ORD1075,2025-08-04,East,Patna,Appliances,Air Purifier,Priya Nair,1,14000,0,14000.0
+ORD1023,2025-08-05,West,Ahmedabad,Furniture,Desk,Neha Gupta,9,12000,15,91800.0
+ORD1070,2025-08-07,South,Bengaluru,Stationery,Pen Set,Karan Mehta,10,300,15,2550.0
+ORD1183,2025-08-09,West,Pune,Furniture,Bookshelf,Amit Verma,2,6000,5,11400.0
+ORD1063,2025-08-09,West,Ahmedabad,Electronics,Smartphone,Karan Mehta,5,22000,0,110000.0
+ORD1170,2025-08-09,West,Mumbai,Electronics,Headphones,Priya Nair,9,3500,0,31500.0
+ORD1057,2025-08-11,East,Kolkata,Stationery,Notebook Pack,Rahul Singh,2,450,15,765.0
+ORD1187,2025-08-12,South,Hyderabad,Stationery,Notebook Pack,Amit Verma,7,450,0,3150.0
+ORD1077,2025-08-12,West,Ahmedabad,Furniture,Desk,Priya Nair,4,12000,5,45600.0
+ORD1195,2025-08-14,West,Ahmedabad,Stationery,Printer Paper,Amit Verma,6,650,0,3900.0
+ORD1032,2025-08-15,West,Mumbai,Stationery,Pen Set,Karan Mehta,4,300,0,1200.0
+ORD1031,2025-08-18,East,Kolkata,Furniture,Office Chair,Neha Gupta,4,7500,15,25500.0
+ORD1142,2025-08-22,East,Patna,Stationery,Printer Paper,Rahul Singh,7,650,5,4322.5
+ORD1166,2025-08-23,South,Hyderabad,Electronics,Headphones,Sneha Iyer,9,3500,5,29925.0
+ORD1140,2025-08-24,South,Bengaluru,Furniture,Office Chair,Rahul Singh,8,7500,5,57000.0
+ORD1010,2025-08-25,North,Chandigarh,Furniture,Bookshelf,Priya Nair,4,6000,0,24000.0
+ORD1079,2025-08-25,North,Jaipur,Electronics,Laptop,Neha Gupta,7,55000,0,385000.0
+ORD1078,2025-08-28,North,Jaipur,Stationery,Printer Paper,Neha Gupta,7,650,0,4550.0
+ORD1117,2025-08-29,East,Kolkata,Appliances,Mixer Grinder,Rahul Singh,8,4500,0,36000.0
+ORD1064,2025-08-31,East,Bhubaneswar,Appliances,Air Purifier,Sneha Iyer,4,14000,15,47600.0
+ORD1096,2025-08-31,West,Ahmedabad,Furniture,Desk,Karan Mehta,10,12000,5,114000.0
+ORD1028,2025-08-31,South,Hyderabad,Furniture,Bookshelf,Neha Gupta,10,6000,15,51000.0
+ORD1102,2025-09-03,West,Mumbai,Electronics,Headphones,Priya Nair,5,3500,10,15750.0
+ORD1092,2025-09-07,West,Pune,Electronics,Smartphone,Neha Gupta,6,22000,0,132000.0
+ORD1167,2025-09-09,North,Delhi,Appliances,Air Purifier,Sneha Iyer,7,14000,0,98000.0
+ORD1113,2025-09-14,North,Jaipur,Stationery,Printer Paper,Karan Mehta,7,650,5,4322.5
+ORD1199,2025-09-14,North,Jaipur,Furniture,Desk,Neha Gupta,10,12000,10,108000.0
+ORD1024,2025-09-22,South,Hyderabad,Stationery,Pen Set,Priya Nair,6,300,10,1620.0
+ORD1179,2025-09-29,West,Mumbai,Furniture,Bookshelf,Neha Gupta,1,6000,0,6000.0
+ORD1087,2025-09-30,East,Patna,Electronics,Headphones,Priya Nair,1,3500,5,3325.0
+ORD1148,2025-10-04,East,Bhubaneswar,Appliances,Microwave,Rahul Singh,4,9000,0,36000.0
+ORD1173,2025-10-12,North,Delhi,Appliances,Microwave,Amit Verma,6,9000,0,54000.0
+ORD1094,2025-10-12,South,Chennai,Furniture,Bookshelf,Neha Gupta,7,6000,10,37800.0
+ORD1093,2025-10-12,East,Bhubaneswar,Stationery,Pen Set,Amit Verma,10,300,5,2850.0
+ORD1051,2025-10-14,South,Hyderabad,Furniture,Bookshelf,Priya Nair,2,6000,5,11400.0
+ORD1194,2025-10-16,South,Hyderabad,Electronics,Laptop,Karan Mehta,8,55000,10,396000.0
+ORD1178,2025-10-17,East,Bhubaneswar,Stationery,Notebook Pack,Sneha Iyer,3,450,0,1350.0
+ORD1091,2025-10-19,South,Chennai,Stationery,Pen Set,Karan Mehta,4,300,10,1080.0
+ORD1062,2025-10-19,West,Ahmedabad,Appliances,Mixer Grinder,Rahul Singh,3,4500,15,11475.0
+ORD1143,2025-10-20,South,Bengaluru,Appliances,Microwave,Rahul Singh,4,9000,10,32400.0
+ORD1128,2025-10-24,East,Kolkata,Stationery,Printer Paper,Sneha Iyer,5,650,15,2762.5
+ORD1049,2025-10-26,North,Chandigarh,Furniture,Bookshelf,Karan Mehta,1,6000,5,5700.0
+ORD1025,2025-10-29,North,Delhi,Furniture,Office Chair,Karan Mehta,6,7500,0,45000.0
+ORD1099,2025-11-02,South,Chennai,Appliances,Air Purifier,Rahul Singh,10,14000,15,119000.0
+ORD1020,2025-11-03,South,Bengaluru,Furniture,Bookshelf,Rahul Singh,9,6000,0,54000.0
+ORD1084,2025-11-07,South,Bengaluru,Stationery,Pen Set,Sneha Iyer,3,300,15,765.0
+ORD1182,2025-11-07,North,Jaipur,Appliances,Mixer Grinder,Priya Nair,7,4500,10,28350.0
+ORD1019,2025-11-08,South,Hyderabad,Electronics,Headphones,Neha Gupta,5,3500,15,14875.0
+ORD1139,2025-11-09,West,Ahmedabad,Furniture,Office Chair,Priya Nair,3,7500,0,22500.0
+ORD1181,2025-11-13,East,Patna,Electronics,Laptop,Amit Verma,3,55000,0,165000.0
+ORD1121,2025-11-15,West,Pune,Electronics,Laptop,Priya Nair,9,55000,5,470250.0
+ORD1110,2025-11-17,East,Patna,Appliances,Microwave,Karan Mehta,4,9000,5,34200.0
+ORD1146,2025-11-18,South,Hyderabad,Stationery,Printer Paper,Sneha Iyer,3,650,0,1950.0
+ORD1153,2025-11-22,West,Mumbai,Stationery,Printer Paper,Priya Nair,4,650,0,2600.0
+ORD1071,2025-11-23,West,Mumbai,Appliances,Air Purifier,Rahul Singh,5,14000,0,70000.0
+ORD1047,2025-11-23,West,Pune,Electronics,Laptop,Rahul Singh,6,55000,0,330000.0
+ORD1017,2025-11-25,North,Chandigarh,Electronics,Headphones,Rahul Singh,9,3500,5,29925.0
+ORD1158,2025-11-27,West,Mumbai,Stationery,Notebook Pack,Rahul Singh,6,450,15,2295.0
+ORD1200,2025-11-27,North,Jaipur,Electronics,Smartphone,Neha Gupta,2,22000,15,37400.0
+ORD1134,2025-11-29,North,Jaipur,Stationery,Pen Set,Amit Verma,10,300,10,2700.0
+ORD1116,2025-11-30,East,Patna,Electronics,Laptop,Priya Nair,8,55000,15,374000.0
+ORD1133,2025-12-02,West,Mumbai,Appliances,Microwave,Neha Gupta,3,9000,10,24300.0
+ORD1156,2025-12-02,East,Patna,Appliances,Mixer Grinder,Amit Verma,3,4500,10,12150.0
+ORD1120,2025-12-03,East,Bhubaneswar,Electronics,Smartphone,Karan Mehta,9,22000,0,198000.0
+ORD1039,2025-12-03,South,Hyderabad,Electronics,Headphones,Karan Mehta,2,3500,10,6300.0
+ORD1107,2025-12-05,North,Chandigarh,Electronics,Laptop,Amit Verma,4,55000,5,209000.0
+ORD1059,2025-12-07,West,Mumbai,Furniture,Desk,Rahul Singh,7,12000,0,84000.0
+ORD1027,2025-12-09,North,Jaipur,Electronics,Headphones,Priya Nair,4,3500,5,13300.0
+ORD1083,2025-12-09,South,Chennai,Furniture,Office Chair,Amit Verma,3,7500,10,20250.0
+ORD1152,2025-12-12,East,Patna,Appliances,Mixer Grinder,Neha Gupta,6,4500,0,27000.0
+ORD1015,2025-12-15,West,Mumbai,Electronics,Laptop,Priya Nair,3,55000,0,165000.0
+ORD1098,2025-12-20,South,Chennai,Furniture,Desk,Neha Gupta,2,12000,15,20400.0
+ORD1101,2025-12-24,South,Bengaluru,Electronics,Laptop,Neha Gupta,9,55000,5,470250.0
+ORD1009,2025-12-26,East,Kolkata,Stationery,Pen Set,Sneha Iyer,4,300,5,1140.0
+ORD1043,2025-12-27,South,Bengaluru,Stationery,Notebook Pack,Rahul Singh,8,450,15,3060.0
+ORD1125,2025-12-28,West,Mumbai,Furniture,Desk,Rahul Singh,5,12000,15,51000.0
+ORD1123,2025-12-30,West,Mumbai,Electronics,Headphones,Neha Gupta,10,3500,0,35000.0
