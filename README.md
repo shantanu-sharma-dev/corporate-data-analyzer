@@ -6,7 +6,6 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-informational)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -14,7 +13,7 @@
 
 Business users often need quick answers from spreadsheets, such as *total sales by region* or *average salary by department*, without writing formulas or code. **Corporate Data Analyzer** solves this with a simple point-and-click desktop interface.
 
-Load a CSV or Excel file, pick a category column, a numeric column, and an aggregation method, and the app instantly produces a sorted report and a chart. Both can be exported with a single click.
+Load a CSV or Excel file `sample_sales.csv`, pick a category column, a numeric column, and an aggregation method, and the app instantly produces a sorted report and a chart. Both can be exported with a single click.
 
 ---
 
@@ -142,10 +141,6 @@ The application validates user actions and shows clear messages for common situa
 - Additional chart types (stacked, scatter, histogram)
 - Custom export location and light/dark themes
 
----
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
 
 
